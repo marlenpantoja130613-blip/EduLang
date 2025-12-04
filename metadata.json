@@ -1,0 +1,5 @@
+{
+  "name": "EduLang Web Platform",
+  "description": "A comprehensive school management system for managing students, teachers, courses, enrollments, and payments with role-based access control.",
+  "requestFramePermissions": []
+}
